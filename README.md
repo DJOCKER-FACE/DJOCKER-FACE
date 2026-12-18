@@ -1,4 +1,4 @@
-![typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Hey+%F0%9F%91%8B+I'm+Ayman+Badissy;CEO+%26+Founder+%40+Quindart;AI+Builder+|+Full-Stack+Engineer;Based+in+Hong+Kong)
+![typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=3000&pause=1000&color=6C63FF&center=true&vCenter=true&width=700&lines=Hey+%F0%9F%91%8B+I'm+Ayman;CEO+%26+Founder+%40+Quindart;AI+Builder+|+Full-Stack+Engineer;Based+in+Hong+Kong)
 
 [![Ayman's website - llm.ma](https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,12,24,30&height=120&section=header&text=&fontSize=0)](https://llm.ma/)
 
